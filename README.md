@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,035 · **Forks**: 125 · **Open issues**: 82 · **Contributors**: 5
+- **Stars**: 6,036 · **Forks**: 125 · **Open issues**: 82 · **Contributors**: 5
 
 ## Totals (cumulative)
 
@@ -56,20 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-08 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-08 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-17 | 0 | 49 | 5 | 2 | 2 | 105 |
-
-## Distribution status
-
-Reported by **8** distros on [repology.org](https://repology.org/project/carbon-now-cli). **5** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `2.1.0` | ✅ latest |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-18 | 0 | 49 | 5 | 2 | 2 | 105 |
 
 ## Improve this data
 
@@ -80,4 +72,4 @@ Install metadata for carbon-now-cli lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T09:25:16Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:27:53Z._
